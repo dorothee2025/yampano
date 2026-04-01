@@ -1,0 +1,160 @@
+:root{
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --accent:#0b6efd;
+  --muted:#6b7280;
+  --radius:10px;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#0f172a; background:var(--bg); -webkit-font-smoothing:antialiased}
+.container{width:95%; max-width:var(--max-width); margin:0 auto}
+.header{background:linear-gradient(90deg, rgba(11,110,253,0.08), rgba(11,110,253,0.03)); backdrop-filter: blur(6px)}
+.nav{display:flex; align-items:center; justify-content:space-between; padding:18px 0}
+.brand{display:flex; align-items:center; gap:10px; font-weight:700; color:var(--accent); text-decoration:none}
+.brand .logo{width:40px; height:40px; background:var(--accent); border-radius:8px; display:inline-block}
+.nav-links{display:flex; gap:18px; align-items:center}
+.nav-links a{color:inherit; text-decoration:none; font-weight:600}
+.btn{background:var(--accent); color:#fff; padding:10px 14px; border-radius:8px; text-decoration:none}
+.hero{display:grid; grid-template-columns:1fr 420px; gap:28px; align-items:center; padding:48px 0}
+.card{background:var(--card); padding:24px; border-radius:var(--radius); box-shadow:0 6px 18px rgba(12,15,22,0.06)}
+.grid{display:grid; gap:20px}
+.services{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+.service-item{padding:18px; border-radius:12px; background:linear-gradient(180deg, rgba(11,110,253,0.03), transparent);}
+h1,h2{margin:0 0 12px 0}
+p{margin:0 0 12px 0; color:var(--muted)}
+.footer{padding:28px 0; color:var(--muted)}
+.form-row{display:flex; gap:12px}
+.input, textarea{width:100%; padding:12px; border:1px solid #e6e9ef; border-radius:8px}
+textarea{min-height:120px; resize:vertical}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .services{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .nav-links{display:none}
+  .services{grid-template-columns:1fr}
+  .hero{padding:28px 0}
+}
+.small{font-size:0.9rem}
+.center{text-align:center}
+.muted{color:var(--muted)}
+.link-ghost{background:transparent; border:1px solid #e6e9ef; padding:8px 12px; border-radius:8px}
+
+/* Modern Social Media Buttons */
+.social-buttons {
+  display: flex;
+  justify-content: space-around;
+  gap: 6px;
+  padding: 6px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 8px;
+}
+
+.social-btn {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.social-btn:active {
+  transform: translateY(0);
+}
+
+.social-btn.liked {
+  background: rgba(0,255,102,0.3) !important;
+  color: #00ff99 !important;
+}
+
+.social-btn i {
+  font-size: 1rem;
+}
+
+/* Comments Section */
+.comments-section {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.comments-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.comment-input {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.comment-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 6px;
+  background: #0e1a34;
+  color: #fff;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.comment-input input:focus {
+  border-color: #00ff66;
+  box-shadow: 0 0 0 2px rgba(0,255,102,0.2);
+}
+
+.post-comment-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #00ff66;
+  color: #000;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.post-comment-btn:hover {
+  background: #00cc55;
+}
+
+.post-comment-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .social-buttons {
+    gap: 4px;
+    padding: 4px;
+  }
+
+  .social-btn {
+    padding: 6px;
+    font-size: 0.8rem;
+    gap: 4px;
+  }
+
+  .social-btn i {
+    font-size: 0.9rem;
+  }
+}
